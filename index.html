@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>JTG Frontend Assignment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <nav class="navbar">
+      <div class="logo">FIGMALAND</div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Product</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonial">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-social">
+        <img src="assestes/icons/ant-design_twitter-outlined.png" alt="Twitter">
+        <img src="assestes/icons/ant-design_facebook-filled.png" alt="Facebook">
+        <img src="assestes/icons/ant-design_linkedin-filled.png" alt="LinkedIn">
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <h1>The best products<br>start with Figma</h1>
+      <p>Most calendars are designed for teams. Slate is designed for freelancers</p>
+      <button class="btn-primary">Try For Free</button>
+      <div class="hero-avatars">
+        <div class="avatar-group">
+          <img src="https://i.pravatar.cc/40?img=1" alt="User">
+          <img src="https://i.pravatar.cc/40?img=2" alt="User">
+          <img src="https://i.pravatar.cc/40?img=3" alt="User">
+          <img src="https://i.pravatar.cc/40?img=4" alt="User">
+          <img src="https://i.pravatar.cc/40?img=5" alt="User">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <h2>Features</h2>
+    <p class="section-subtitle">Most calendars are designed for teams.<br>Slate is designed for freelancers</p>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2091F9" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <h3>OpenType features<br>Variable fonts</h3>
+        <p>Slate helps you see how many more days you need to work to reach your financial goal.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2091F9" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+            <line x1="3" y1="9" x2="21" y2="9"/>
+            <line x1="9" y1="21" x2="9" y2="9"/>
+          </svg>
+        </div>
+        <h3>Design with real data</h3>
+        <p>Slate helps you see how many more days you need to work to reach your financial goal.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2091F9" stroke-width="2">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+        </div>
+        <h3>Fastest way to<br>take action</h3>
+        <p>Slate helps you see how many more days you need to work to reach your financial goal.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="video-section">
+    <div class="video-wrapper">
+      <video id="promoVideo" poster="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="play-overlay" id="playOverlay">
+        <div class="play-button">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="white">
+            <polygon points="5,3 19,12 5,21"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANIZE SECTION -->
+  <section class="organize-section">
+    <div class="organize-container">
+      <div class="organize-content">
+        <h2>Fastest way to<br>organize</h2>
+        <p>Most calendars are designed for teams.<br>Slate is designed for freelancers</p>
+        <button class="btn-primary">Try For Free</button>
+      </div>
+      <div class="organize-image">
+        <img src="assestes/icons/Frame 18 (1).png" alt="Desktop Dashboard">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROTOTYPING SECTION -->
+  <section class="prototype-section">
+    <div class="prototype-container">
+      <div class="prototype-content">
+        <span class="prototype-tag">At your Fingertips</span>
+        <h2>Lightning fast<br>prototyping</h2>
+        <h4>Subscribe to our Newsletter</h4>
+        <p>Available exclusivly on Figmaland</p>
+        <div class="subscribe-form">
+          <input type="email" placeholder="Your Email">
+          <button class="btn-primary">Subscribe</button>
+        </div>
+      </div>
+      <div class="prototype-image">
+        <img src="assestes/images/right.png" alt="Dashboard preview">
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="partners-section">
+    <h2>Partners</h2>
+    <p class="section-subtitle">Most calendars are designed for teams.<br>Slate is designed for freelancers</p>
+    
+    <div class="partners-grid">
+      <div class="partner-card">
+        <span class="partner-label">Client Name</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
+      </div>
+      <div class="partner-card">
+        <span class="partner-label">Client Name</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+      </div>
+      <div class="partner-card">
+        <span class="partner-label">Client Name</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg" alt="Microsoft">
+      </div>
+      <div class="partner-card">
+        <span class="partner-label">Client Name</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Uber_logo_2018.png" alt="Uber">
+      </div>
+      <div class="partner-card">
+        <span class="partner-label">Client Name</span>
+        <img src="assestes/icons/4a7e386f64b5c35bf0c34acd9c8b348371782dcc.png" alt="Dropbox">
+      </div>
+      <div class="partner-card">
+        <span class="partner-label">Client Name</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
+      </div>
+      <div class="partner-card">
+        <span class="partner-label">Client Name</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Uber_logo_2018.png" alt="Uber">
+      </div>
+      <div class="partner-card">
+        <span class="partner-label">Client Name</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+      </div>
+    </div>
+    <button class="btn-primary">Try For Free</button>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="testimonial" id="testimonial">
+    <h2>Testimonials</h2>
+    <div class="testimonial-logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM">
+    </div>
+    <p class="testimonial-intro">Most calendars are designed for teams. Slate is designed for freelancers<br>who want a simple way to plan their schedule.</p>
+
+    <div class="slider">
+      <div class="slide active">
+        <div class="slide-content">
+          <div class="testimonial-avatar">
+            <img src="https://i.pravatar.cc/60?img=11" alt="John Doe">
+          </div>
+          <h4 class="testimonial-name">John Doe</h4>
+          <p class="testimonial-role">CEO at TechCorp</p>
+        </div>
+      </div>
+      <div class="slide">
+        <div class="slide-content">
+          <div class="testimonial-avatar">
+            <img src="https://i.pravatar.cc/60?img=12" alt="Jane Smith">
+          </div>
+          <h4 class="testimonial-name">Jane Smith</h4>
+          <p class="testimonial-role">Designer at Creative</p>
+        </div>
+      </div>
+      <div class="slide">
+        <div class="slide-content">
+          <div class="testimonial-avatar">
+            <img src="https://i.pravatar.cc/60?img=13" alt="Mike Johnson">
+          </div>
+          <h4 class="testimonial-name">Mike Johnson</h4>
+          <p class="testimonial-role">Developer at StartupX</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <h2>Pricing</h2>
+    <p class="section-subtitle">Most calendars are designed for teams.<br>Slate is designed for freelancers</p>
+
+    <div class="pricing-cards">
+      <div class="price-card">
+        <h4>FREE</h4>
+        <p class="price-desc">Organize across all apps by hand</p>
+        <div class="price-amount">
+          <span class="currency">$</span>
+          <span class="amount">0</span>
+          <span class="period">/Month</span>
+        </div>
+        <ul class="price-features">
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+        </ul>
+        <button class="btn-outline">Order Now</button>
+      </div>
+
+      <div class="price-card highlight">
+        <h4>STANDARD</h4>
+        <p class="price-desc">Organize across all apps by hand</p>
+        <div class="price-amount">
+          <span class="currency">$</span>
+          <span class="amount">10</span>
+          <span class="period">/Month</span>
+        </div>
+        <ul class="price-features">
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+        </ul>
+        <button class="btn-primary">Order Now</button>
+      </div>
+
+      <div class="price-card">
+        <h4>BUSINESS</h4>
+        <p class="price-desc">Organize across all apps by hand</p>
+        <div class="price-amount">
+          <span class="currency">$</span>
+          <span class="amount">99</span>
+          <span class="period">/Month</span>
+        </div>
+        <ul class="price-features">
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+        </ul>
+        <button class="btn-outline">Order Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p class="section-subtitle">Most calendars are designed for teams.<br>Slate is designed for freelancers</p>
+
+    <div class="contact-container">
+      <div class="contact-form-wrapper">
+        <h3>Contact Us</h3>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Full Name" required minlength="2">
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required minlength="10"></textarea>
+            <span class="error-message"></span>
+          </div>
+          <button type="submit" class="btn-primary">Send</button>
+        </form>
+      </div>
+
+      <div class="contact-info-wrapper">
+        <div class="contact-info-cards">
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2091F9" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <p>1702 Olympic Boulevard<br>Santa Monica, CA 90404</p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2091F9" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <p>(480) 555-0103</p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2091F9" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <p>info@figmaland.com</p>
+          </div>
+        </div>
+        <div class="map-wrapper">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.7152203584424!2d-118.47044908478515!3d34.02116248061524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bb35844a3b1b%3A0x6a5a8f6e1e6b4c4a!2s1702%20Olympic%20Blvd%2C%20Santa%20Monica%2C%20CA%2090404%2C%20USA!5e0!3m2!1sen!2sin!4v1640000000000!5m2!1sen!2sin"
+            width="100%"
+            height="300"
+            style="border:0; border-radius: 8px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="contact-social">
+          <a href="#"><img src="assestes/icons/ant-design_twitter-outlined.png" alt="Twitter"></a>
+          <a href="#"><img src="assestes/icons/ant-design_facebook-filled.png" alt="Facebook"></a>
+          <a href="#"><img src="assestes/icons/ant-design_linkedin-filled.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <div class="modal-icon">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="2">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+          <polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+      </div>
+      <h3>Success!</h3>
+      <p>Your query sent successfully</p>
+      <button id="closeModal" class="btn-primary">Close</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Partners</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Tomothy</h4>
+        <ul>
+          <li><a href="#">Eleanor Edwards</a></li>
+          <li><a href="#">Ted Robertson</a></li>
+          <li><a href="#">Annette Russell</a></li>
+          <li><a href="#">Jennie Mckinney</a></li>
+          <li><a href="#">Gloria Richards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Jane Black</h4>
+        <ul>
+          <li><a href="#">Philip Jones</a></li>
+          <li><a href="#">Product</a></li>
+          <li><a href="#">Colleen Russell</a></li>
+          <li><a href="#">Marvin Hawkins</a></li>
+          <li><a href="#">Bruce Simmmons</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <div class="footer-info">
+          <div class="footer-info-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>7480 Mistwood Hollo</span>
+          </div>
+          <div class="footer-info-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+              <line x1="12" y1="18" x2="12.01" y2="18"/>
+            </svg>
+            <span>(239) 555-0108</span>
+          </div>
+        </div>
+        <div class="footer-social">
+          <a href="#"><img src="assestes/icons/ant-design_twitter-outlined.png" alt="Twitter"></a>
+          <a href="#"><img src="assestes/icons/ant-design_facebook-filled.png" alt="Facebook"></a>
+          <a href="#"><img src="assestes/icons/ant-design_linkedin-filled.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>
